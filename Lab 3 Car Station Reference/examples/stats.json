@@ -1,0 +1,18 @@
+{
+  "TOTAL": 15,
+  "REJECTED": 5,
+  "ELECTRIC": 3,
+  "GAS": 7,
+  "PEOPLE": 8,
+  "ROBOTS": 2,
+  "DINING": 4,
+  "NOT_DINING": 6,
+  "DINING_BY": {
+    "PEOPLE": 2,
+    "ROBOTS": 2
+  },
+  "CONSUMPTION": {
+    "ELECTRIC": 65,
+    "GAS": 105
+  }
+}
